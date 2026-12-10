@@ -30,22 +30,35 @@ A curated list of full-duplex spoken dialogue models.
 ## Datasets
 | Title | Year | Open | Relevant&nbsp;Resources |
 |:--|:-:|:-:|:-:|
+| **EmiliaDuplex: A Large-Scale Multilingual Full-Duplex Speech Dialogue Dataset** | 2026 | Data | [arXiv](https://arxiv.org/abs/2612.13684)/[Huggingface](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) |
 | **otoSpeech-full-duplex-turn-104h: Full-Duplex Conversational Speech with Turn-Taking Annotations** | 2026 | Data | [Huggingface](https://huggingface.co/datasets/otoearth/otoSpeech-full-duplex-turn-104h)/[TurnBench](https://turnbench.sesame.com/)/[Catalog](https://www.fullduplex.ai/datasets/otospeech-fd-turn-104h) |
 | **otoSpeech-full-duplex-task-oriented-20h: Full-Duplex Task-Oriented Conversations** | 2026 | Data | [Huggingface](https://huggingface.co/datasets/otoearth/otoSpeech-full-duplex-task-oriented-20h)/[Catalog](https://www.fullduplex.ai/datasets/otospeech-fd-task-20h) |
 | **otoSpeech-full-duplex-280h: Full-Duplex Conversational Speech Dataset** | 2026 | Data | [Huggingface](https://huggingface.co/datasets/otoearth/otoSpeech-full-duplex-280h)/[Catalog](https://www.fullduplex.ai/datasets/otospeech-fd-280h) |
 | **MultiTalk: Scaling Full-Duplex Speech Models to Long, Multi-Party, Bilingual Conversation** | 2026 | Data | [arXiv](https://arxiv.org/abs/2609.36903)/[Huggingface](https://huggingface.co/MultiTalk) |
+| **DuplexDrama: A Synthesized Dialogue Dataset with Scenarios, Full-Duplex Behaviors, Expressive Speech, and Sound Events** | 2026 | Data | [arXiv](https://arxiv.org/abs/2609.12872)/[Demo](https://dunjie5465.github.io/duplexdrama-demo/) |
 | **ConversationalVoice: Full-Duplex Speech Data from Real Conversations** | 2026 | Code | [arXiv](https://arxiv.org/abs/2609.08147)/[Github](https://github.com/avera-labs/ConversationalVoice)/[Demo](https://avera-labs.github.io/ConversationalVoice/) |
 | **DuplexGen: Adaptive Synthesis of Human-AI Turn-Taking Dialogues** | 2026 | Data + code | [arXiv](https://arxiv.org/abs/2607.26178)/[Github](https://github.com/duplexgen/duplexgen-code)/[Huggingface](https://huggingface.co/DuplexGen)/[Demo](https://duplexgen.github.io/) |
 | **DuplexChat: Constructing Speaker-Separated Full-Duplex Dialogue Speech at Scale for Spoken Dialogue Language Modeling** | 2026 | Data + code | [arXiv](https://arxiv.org/abs/2607.04941)/[Github](https://github.com/sarulab-speech/DuplexChat)/[Huggingface](https://huggingface.co/datasets/sarulab-speech/DuplexChat) |
 | **SOMMELIER: Scalable Open Multi-turn Audio Pre-processing for Full-duplex Speech Language Models** | 2026 | Code (pipeline) | [arXiv](https://arxiv.org/abs/2603.25750)/[Demo](https://kyudan1.github.io/sommelier.github.io//)/[Github](https://github.com/naver-ai/sommelier)/[Blog](https://clova.ai/en/tech-blog/conversation-doesnt-wait-its-turn-sommelier-a-data-pipeline-for-real-time-conversational-voice-ai) |
 | **SmoothConv & DuplexConv: Large-Scale Chinese Full-Duplex Speech Datasets for Conversational AI** | 2026 | Data + code | [Github](https://github.com/qualialabsAI/SmoothConv-DuplexConv)/[Demo](https://qualialabsai.github.io/SmoothConv-DuplexConv)/[Huggingface](https://huggingface.co/datasets/qualialabsAI) |
 | **TURNS-2K** | 2025 | Data | [Github](https://github.com/latishab/turnsense)/[Huggingface](https://huggingface.co/datasets/latishab/turns-2k) |
+| **Open-Source Full-Duplex Conversational Datasets for Natural and Interactive Speech Synthesis (MagicHub)** | 2025 | Data | [arXiv](https://arxiv.org/abs/2509.04093)/[Huggingface](https://huggingface.co/MagicHub) |
+| **Seamless Interaction: Dyadic Audiovisual Motion Modeling and Large-Scale Dataset** | 2025 | Data + code | [arXiv](https://arxiv.org/abs/2506.22554)/[Github](https://github.com/facebookresearch/seamless-interaction)/[Huggingface](https://huggingface.co/datasets/facebook/seamless-interaction) |
 
 
 
 ## Models
 | Title | Year | Type | Open | Relevant&nbsp;Resources |
 |:--|:-:|:--|:-:|:-:|
+| **AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2612.13684)/[Github](https://github.com/AmphionTeam/AmphionLive)/[Huggingface](https://huggingface.co/AmphionLive)/[Demo](https://amphionlive.github.io) |
+| **Gemini 4 Live** | 2026 | End-to-end (omni) | API / closed | [Official Blog](https://blog.google/technology/ai/gemini-4-live/) |
+| **Haru (Haru-4B & Haru-122B-A10B-Preview)** | 2026 | End-to-end | Code + weights | [Github](https://github.com/higurashi-ai/Haru)/[Huggingface](https://huggingface.co/collections/higurashi-ai/haru) |
+| **Sophon-Realtime v2** | 2026 | End-to-end | Code + weights | [Github](https://github.com/adventists-ai/sophon-realtime)/[Huggingface](https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B)/[Demo](https://huggingface.co/spaces/adventists-ai/Sophon-Realtime-v2) |
+| **RightNow Duplex (duplex-v0)** | 2026 | End-to-end | Code + weights | [Huggingface](https://huggingface.co/RightNowAI/duplex-v0) |
+| **caramel-1** | 2026 | End-to-end | Code + weights | [Github](https://github.com/naklecha/caramel-1)/[Huggingface](https://huggingface.co/naklecha/caramel-1) |
+| **GPT-Live / GPT-Live-1.1** | 2026 | End-to-end | API / closed | [Official Blog](https://openai.com/index/introducing-gpt-live/) |
+| **MAI Realtime 1** | 2026 | End-to-end | API / closed | [Official Blog](https://microsoft.ai/news/introducing-mai-realtime-1/) |
+| **Nuplex 1.0** | 2026 | End-to-end (omni) | API / closed | [Official Blog](https://nuancelabs.ai/blog/meet-emma-the-first-nuplex-persona) |
 | **Duopra: From Full-Duplex Conversation to Full-Duplex Agency** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2611.25773)/[Github](https://github.com/cyChen2003/duopra)/[Huggingface](https://huggingface.co/Chechen123/Duopra)/[Demo](https://cychen2003.github.io/duopra/) |
 | **Duo: A Reciprocal World Model for Full-Duplex Interaction** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2611.15131)/[Github](https://github.com/inclusionAI/Duo)/[Huggingface](https://huggingface.co/collections/inclusionAI/duo-v1)/[Demo](https://duo-v1.github.io/) |
 | **Sophon-Realtime v1** | 2026 | Cascaded | Code + weights | [Github](https://github.com/adventists-ai/sophon-realtime)/[HF-Tag](https://huggingface.co/adventists-ai/Sophon-Realtime-32B-Tag)/[HF-Flash](https://huggingface.co/adventists-ai/Sophon-Realtime-32B-Flash) |
@@ -64,9 +77,17 @@ A curated list of full-duplex spoken dialogue models.
 | **F-Actor: Controllable Conversational Behaviour in Full-Duplex Models** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2601.11329)/[Github](https://github.com/MaikeZuefle/f-actor)/[Huggingface](https://huggingface.co/maikezu/f-actor) |
 | **Alba: LFM3-Audio-2B fine-tuned for full duplex on a 4 GB laptop GPU, with frozen tests and a failure analysis** | 2026 | End-to-end | Code + weights | [Github](https://github.com/Echolonius/alba-duplex-research) |
 | **Dessa** | 2026 | End-to-end | - | [Demo](https://block.xyz/dessa) |
+| **Integrate the Reward, Don't Sample It: Window Likelihood for Interruptions and Backchannels in Full-Duplex Speech Models** | 2026 | Method | — | [arXiv](https://arxiv.org/abs/2610.35581) |
+| **Diagnosing and Mitigating Long-Session Degradation in Full-Duplex Speech Models** | 2026 | Method | Code | [arXiv](https://arxiv.org/abs/2610.34991)/[Github](https://github.com/KIMJUNHO333/dmlsd-fdsm-code)/[Demo](https://kimjunho333.github.io/dmlsd-fdsm/) |
+| **Why Full-Duplex Speech Models Collapse in Long Conversations** | 2026 | Method | — | [arXiv](https://arxiv.org/abs/2610.32349) |
+| **ELLSA 2: Full-Duplex Interaction with Speech, Expressions and Gestures** | 2026 | End-to-end (omni) | Code | [arXiv](https://arxiv.org/abs/2610.21452)/[Github](https://github.com/bytedance/SALMONN/tree/ELLSA2) |
 | **Diffuplex: Full-duplex Spoken Language Modeling with Discrete Diffusion** | 2026 | End-to-end | To be released | [arXiv](https://arxiv.org/abs/2610.17780)/[Demo](https://cchen1436.github.io/diffuplex-website/) |
 | **D2: High-Capability Full-Duplex Spoken Language Models from Half-Duplex Backbones** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2610.17124)/[Github](https://github.com/penguinfish1688/D2-dialogue-to-duplex)/[Huggingface](https://huggingface.co/penguinfish1688/dialogue-to-duplex)/[Demo](https://d2-duplex-demo.github.io/) |
+| **RUBATO: Decoupled Clocks Allow Full-Duplex Models to Think as Fast as They Can** | 2026 | Method | — | [arXiv](https://arxiv.org/abs/2610.14299) |
+| **SteerablePlex: Can We Steer Full-Duplex Models?** | 2026 | Method | — | [arXiv](https://arxiv.org/abs/2610.12201) |
+| **DuplexAgent-RSI: Recursive Harness Improvement for Full-Duplex Voice Agent Collaboration** | 2026 | Framework | — | [arXiv](https://arxiv.org/abs/2610.11299) |
 | **DuplexJev: Batched Speech Decisions Without Decoding** | 2026 | Component | Code + weights | [arXiv](https://arxiv.org/abs/2610.02638)/[Github](https://github.com/adventists-ai/duplexjev)/[Huggingface](https://huggingface.co/adventists-ai)/[Demo](https://adventists-ai.github.io/duplexjev/) |
+| **CharDuplex: Building Character-Consistent Full-Duplex Spoken Dialogue Models** | 2026 | End-to-end | — | [arXiv](https://arxiv.org/abs/2609.34461) |
 | **Context Spanning: A Communication Framework for Full-Duplex Speech Models and External LLM Backends** | 2026 | Component — retrieval | Code + weights | [arXiv](https://arxiv.org/abs/2609.33443)/[Github](https://github.com/mindlogic-ai/Context-Spanning)/[Huggingface](https://huggingface.co/mindlogicinc/context-spanning-7b) |
 | **Realtime-Venus: A full-duplex interaction system with asynchronous delegation** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2609.13814)/[Github](https://github.com/inclusionAI/Realtime-Venus)/[Huggingface](https://huggingface.co/inclusionAI/Realtime-Venus)/[Demo](https://realtime-venus.github.io/) |
 | **SteerDuplex: Steerable Duplex Speech Dialogue Models** | 2026 | End-to-end | To be released | [arXiv](https://arxiv.org/abs/2609.12623)/[Github](https://github.com/Utkarsh4430/SteerDuplex) |
@@ -76,8 +97,11 @@ A curated list of full-duplex spoken dialogue models.
 | **Qwen Audio Agent** | 2026 | Cascaded | Code | [Github](https://github.com/QwenAudio/qwen-audio-agent) |
 | **Dual-Axis Generative Reward Model Toward Semantic and Turn-taking Robustness in Interactive Spoken Dialogue Models** | 2026 | Method | Code | [arXiv](https://arxiv.org/abs/2604.14920)/[Github](https://github.com/MM-Speech/DualAxisRM) |
 | **DuplexOmni: Real-Time Listening, Seeing, Thinking, and Speaking for Full-Duplex Interaction** | 2026 | End-to-end (omni) | Code | [arXiv](https://arxiv.org/abs/2606.09186)/[Github](https://github.com/MuyeHuang/DuplexOmni) |
+| **DuplexPO: Decoupling Conversational Dynamics in Full-Duplex Spoken Models through Reinforcement Learning** | 2026 | Method | Code | [arXiv](https://arxiv.org/abs/2607.07148)/[Github](https://github.com/LiYuxin44/DuplexPO_official) |
 | **Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2607.06540)/[Github](https://github.com/HITsz-TMG/Lychee-FD)/[Huggingface](https://huggingface.co/HIT-TMG/Lychee-FD)/[Demo](https://hitsz-tmg.github.io/Lychee-FD/lychee-fd-showcase/) |
+| **Moshi-Face: Integrating Facial Generation into Full-Duplex Spoken Dialogue Systems** | 2026 | End-to-end (omni) | — | [arXiv](https://arxiv.org/abs/2606.21970) |
 | **BayLing-Duplex: Native Full-Duplex Speech Dialogue with a Single Autoregressive LLM** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2606.14528)/[Github](https://github.com/BayLing-Models/BayLing-Duplex)/[Huggingface](https://huggingface.co/BayLing-Models/BayLing-Duplex) |
+| **DyaPlex: Full-Duplex Speech-Motion Model for Dyadic Interaction** | 2026 | End-to-end (omni) | — | [arXiv](https://arxiv.org/abs/2606.03874) |
 | **TurnSense and TurnSense 1.1: Three-Class Semantic Turn Detection for Chinese and English Speech Interaction** | 2026 | Component — turn detection | Code + weights | [Github](https://github.com/Bairong-Xdynamics/TurnSense)/[Huggingface](https://huggingface.co/brgroup/TurnSense) |
 | **DuplexSLA: A Full-Duplex Spoken Language Model with Synchronized Speech, Language, and Action** | 2026 | End-to-end | To be released | [arXiv](https://arxiv.org/abs/2605.20755)/[Github](https://github.com/hyzhang24/DuplexSLA)/[Demo](https://hyzhang24.github.io/DuplexSLA/) |
 | **X-Talk: On the Underestimated Potential of Modular Speech-to-Speech Dialogue System** | 2025 | Cascaded | Code | [arXiv](https://arxiv.org/abs/2512.18706)/[Github](https://github.com/xcc-zach/xtalk)/[Demo](https://xtalk.sjtuxlance.com/) |
@@ -127,10 +151,18 @@ A curated list of full-duplex spoken dialogue models.
 ## Benchmark
 | Title | Year | Relevant&nbsp;Resources |
 |:--|:-:|:-:|
+| **AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue** | 2026 | [arXiv](https://arxiv.org/abs/2612.11004)/[Github](https://github.com/SeerRay-Lab/AV-DuplexBench) |
+| **Joi-Bench-Task: Benchmarking Task Coordination in Full-duplex Voice Agents through Interactive Simulation** | 2026 | [arXiv](https://arxiv.org/abs/2611.12118) |
 | **InteractionBench: Measuring Timing, Task Accuracy, Whisper and Volume, and Grounding in Real-Time Voice Systems** | 2026 | [arXiv](https://arxiv.org/abs/2611.02430)/[Github](https://github.com/avera-labs/InteractionBench)/[Demo](https://avera-labs.github.io/InteractionBench/) |
+| **FD-LHB: Why Full-Duplex Speech Models Collapse in Long Conversations** | 2026 | [arXiv](https://arxiv.org/abs/2610.32349) |
 | **DuplexLedger: Benchmarking Transactional Memory in Full-Duplex Speech Agents** | 2026 | [arXiv](https://arxiv.org/abs/2610.27581)/[Github](https://github.com/lyx-researcher/DuplexLedger)/[Dataset](https://huggingface.co/datasets/dontdef/DuplexLedger) |
+| **DyaFDB: Conversation Is a Two-Body Problem: Dyadic Evaluation of Full-Duplex Dialogue Models** | 2026 | [arXiv](https://arxiv.org/abs/2610.08125) |
+| **LateIntent-Bench: When Intent Arrives Late: A Benchmark for Full-Duplex Speech Models under Delayed Intent Revelation** | 2026 | [arXiv](https://arxiv.org/abs/2610.00272) |
+| **DuplexAct-Bench: Broadening Full-Duplex Speech Evaluation toward Proactive Interaction across Diverse Behavioral Requirements** | 2026 | [arXiv](https://arxiv.org/abs/2609.39446)/[Demo](https://alitaxky.icu/DuplexAct-Bench/) |
+| **APEX-Voice: Can Voice Agents Complete Professional Workflows Through Full-Duplex Interaction** | 2026 | [arXiv](https://arxiv.org/abs/2609.34973)/[Github](https://github.com/apex-voice/code)/[Dataset](https://huggingface.co/datasets/puneetUMD/APEX-Voice) |
 | **Duplex-MPE: Benchmarking Multi-Party Interaction in Full-Duplex Dialogue** | 2026 | [arXiv](https://arxiv.org/abs/2609.31948)/[Demo](https://step-out.github.io/Duplex-MPE-Page/)/[Dataset](https://huggingface.co/datasets/ChengqianMa/Duplex-MPE) |
 | **DuplexSpeechBench-IFEval: Evaluating Implicit Instruction Following in Full-Duplex Voice Agents** | 2026 | [arXiv](https://arxiv.org/abs/2609.03423)/[Dataset](https://huggingface.co/datasets/puneetUMD/DSB-IFEval) |
+| **DuplexWorld: Can voice agents help you get through the day?** | 2026 | [arXiv](https://arxiv.org/abs/2608.10716)/[Demo](https://duplexworld.github.io) |
 | **M3-DuplexBench: A Multi-Turn, Multilingual, Multidomain Benchmark for Full-Duplex Spoken Dialogue Models** | 2026 | [arXiv](https://arxiv.org/abs/2607.29125)/[Github](https://github.com/nttcslab-sp/m3-duplexbench) |
 | **VideoFDB: Evaluating Full-Duplex Vision-Speech Capabilities in Conversational Agents** | 2026 | [arXiv](https://arxiv.org/abs/2605.30256)/[Demo](https://research.nvidia.com/labs/amri/projects/video-fdb/)/[Dataset](https://huggingface.co/datasets/nvidia/video-full-duplex-benchmark) |
 | **Omni-DuplexEval: Evaluating Real-time Duplex Omni-modal Interaction** | 2026 | [arXiv](https://arxiv.org/abs/2605.17360)/[Github](https://github.com/OpenBMB/Omni-DuplexEval)/[Dataset](https://huggingface.co/datasets/Hothan/Omni-DuplexEval) |
