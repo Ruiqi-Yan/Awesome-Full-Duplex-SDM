@@ -151,6 +151,7 @@ A curated list of full-duplex spoken dialogue models.
 ## Benchmark
 | Title | Year | Relevant&nbsp;Resources |
 |:--|:-:|:-:|
+| **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?** | 2026 | [arXiv](https://arxiv.org/abs/2612.30293)/[Dataset](https://huggingface.co/datasets/sungguk/aicc-bench)/[Demo](https://sunggukcha.github.io/aicc-bench/) |
 | **AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue** | 2026 | [arXiv](https://arxiv.org/abs/2612.11004)/[Github](https://github.com/SeerRay-Lab/AV-DuplexBench) |
 | **Joi-Bench-Task: Benchmarking Task Coordination in Full-duplex Voice Agents through Interactive Simulation** | 2026 | [arXiv](https://arxiv.org/abs/2611.12118) |
 | **InteractionBench: Measuring Timing, Task Accuracy, Whisper and Volume, and Grounding in Real-Time Voice Systems** | 2026 | [arXiv](https://arxiv.org/abs/2611.02430)/[Github](https://github.com/avera-labs/InteractionBench)/[Demo](https://avera-labs.github.io/InteractionBench/) |
