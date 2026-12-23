@@ -50,6 +50,7 @@ A curated list of full-duplex spoken dialogue models.
 ## Models
 | Title | Year | Type | Open | Relevant&nbsp;Resources |
 |:--|:-:|:--|:-:|:-:|
+| **Rush-Omni-2B** | 2026 | End-to-end (omni) | Code + weights | [Github](https://github.com/Shiyao-Huang/rush)/[Huggingface](https://huggingface.co/swmt/Rush-2B)/[Demo](https://huggingface.co/spaces/swmt/rush) |
 | **AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent** | 2026 | End-to-end | Code + weights | [arXiv](https://arxiv.org/abs/2612.13684)/[Github](https://github.com/AmphionTeam/AmphionLive)/[Huggingface](https://huggingface.co/AmphionLive)/[Demo](https://amphionlive.github.io) |
 | **Gemini 4 Live** | 2026 | End-to-end (omni) | API / closed | [Official Blog](https://blog.google/technology/ai/gemini-4-live/) |
 | **Haru (Haru-4B & Haru-122B-A10B-Preview)** | 2026 | End-to-end | Code + weights | [Github](https://github.com/higurashi-ai/Haru)/[Huggingface](https://huggingface.co/collections/higurashi-ai/haru) |
